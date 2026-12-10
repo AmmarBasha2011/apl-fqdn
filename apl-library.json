@@ -1,0 +1,20 @@
+{
+  "name": "fqdn",
+  "package": "fqdn",
+  "version": "1.0.0",
+  "title": "مكتبة fqdn للغة APL",
+  "description": "مكتبة fqdn للغة APL. كلمات عربية للغة APL تلف حزمة fqdn.",
+  "entry": "fqdn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fqdn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fqdn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fqdn"
+}
