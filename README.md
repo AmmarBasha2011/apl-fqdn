@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة fqdn للغة APL
 
 مكتبة fqdn للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fqdn`.
